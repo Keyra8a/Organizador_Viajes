@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #111;
+    color: #fff; 
+    padding: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1e90ff;
+}
+
+section {
+    background-color: #1c1c1c; 
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(30, 144, 255, 0.3);
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #1e90ff;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #1e90ff;
+    border-radius: 6px;
+    background-color: #222;
+    color: #fff;
+}
+
+input:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+button {
+    background-color: #1e90ff;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #3498db;
+}
+
+.error {
+    color: #e74c3c;
+    margin-top: 5px;
+    font-size: 0.9em;
+}
+
+#lista-tareas {
+    margin-top: 15px;
+    list-style: none;
+}
+
+#lista-tareas li {
+    background-color: #222;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.2s;
+}
+
+#lista-tareas li:hover {
+    background-color: #1a1a1a;
+}
+
+#lista-tareas li.completed span {
+    text-decoration: line-through;
+    opacity: 0.6;
+    color: #999;
+}
+
+#lista-tareas span {
+    flex: 1;
+    margin-left: 10px;
+}
+
+#lista-tareas button {
+    background: #e74c3c;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.2s;
+    margin-left: 10px;
+}
+
+#lista-tareas button:hover {
+    background: #c0392b;
+}
+
+#nueva-tarea {
+    border: 1px solid #1e90ff;
+    background-color: #222;
+    color: #fff;
+}
+
+#nueva-tarea:focus {
+    border-color: #3498db;
+}

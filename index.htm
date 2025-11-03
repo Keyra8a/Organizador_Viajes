@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organizador de Viajes</title>
+    <link rel="stylesheet" href="style/main.css">
+</head>
+<body>
+    <h2>Organizador de Viajes</h2>
+
+    <section id="form-section">
+        <h2>Registrar Viajes</h2>
+        <form id="form-viaje">
+            <label>Nombre del viaje</label>
+            <input type="text" id="nombre" required minlength="3">
+            <small class="error" id="error-nombre"></small>
+
+            <label>Ciudad de destino</label>
+            <input type="text" id="destino" required>
+            <small class="error" id="error-destino"></small>
+
+            <label>Fecha de salida</label>
+            <input type="date" id="salida" required>
+            <small class="error" id="error-salida"></small>
+
+            <label>Fecha de regreso</label>
+            <input type="date" id="regreso" required>
+            <small class="error" id="error-regreso"></small>
+
+            <label>Email de contacto</label>
+            <input type="email" id="email" required>
+            <small class="error" id="error-email"></small>
+
+            <button type="submit" id="btn-guardar">Guardar Viaje</button>
+        </form>
+    </section>
+
+    <section id="info-viaje">
+        <h2>Viaje Guardado</h2>
+        <p><b>Nombre:</b> <span id="info-nombre"></span></p>
+        <p><b>Destino:</b> <span id="info-destino"></span></p>
+        <p><b>Fechas:</b> <span id="info-fechas"></span></p>
+        <p><b>Email:</b> <span id="info-email"></span></p>
+    </section>
+
+    <section id="clima">
+        <h2>Clima en el Destino</h2>
+        <p id="ciudad"></p>
+        <p id="temp"></p>
+        <p id="estado"></p>
+        <img id="icono" alt="Icono del clima">
+    </section>
+
+    <section id="tareas-section">
+        <h2>Lista del viaje</h2>
+        <div>
+            <input type="text" id="nueva-tarea" placeholder="Agregar tarea">
+            <button id="btn-agregar">Agregar</button>
+        </div>
+        <ul id="lista-tareas"></ul>
+    </section>
+    <script src="javascrip/app.js"></script>
+</body>
+</html>
